@@ -1,0 +1,136 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #1e1e1e;
+  color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 750px;
+}
+
+.flex-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  width: 80%;
+  background: #333;
+  padding: 20px;
+  border-radius: 10px;
+     animation-name: fundo;
+    animation-duration: 4s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+}
+
+.flex-item {
+  background: #4caf50;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 8px;
+  text-align: center;
+  flex: 1;
+  color: white;
+  font-size: 18px;
+    animation-name: pisca;
+    animation-duration: 4s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+}
+@keyframes pisca {
+    0%   { left: 0px; background-color: #5E98F1; }
+    25%  { left: 100px; background-color: #1c4ac9; }
+    50%  { left: 0px; background-color: #2293c7; }
+    75%  { left: -100px; background-color: #1d4db6; }
+    100% { left: 0px; background-color: #305997; }
+}
+
+@keyframes brilha {
+    0%   { left: 0px; background-color: #f32e2e; }
+    25%  { left: 100px; background-color: #c91c1c; }
+    50%  { left: 0px; background-color: #c72222; }
+    75%  { left: -100px; background-color: #b61d1d; }
+    100% { left: 0px; background-color: #973030; }
+}
+
+@keyframes fundo {
+    0%   { left: 0px; background-color: #292929; }
+    25%  { left: 100px; background-color: #4b4949; }
+    50%  { left: 0px; background-color: #272727; }
+    75%  { left: -100px; background-color: #252222; }
+    100% { left: 0px; background-color: #4e4e4e; }
+}
+
+
+
+
+@media screen and (max-width: 480px) {
+  .flex-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .flex-item {
+    width: 100%;
+    font-size: 14px; 
+    animation-name: brilha;
+    animation-duration: 4s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+}
+
+@media screen and (min-width: 481px) and (max-width: 768px) {
+  .flex-container {
+    flex-direction: column;
+    align-items: stretch;
+
+  }
+
+  .flex-item {
+    width: 100%;
+    font-size: 16px;
+    animation-name: pisca;
+    animation-duration: 4s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    
+  }
+}
+
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  .flex-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .flex-item {
+    font-size: 18px;
+    animation-name: brilha;
+    animation-duration: 4s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+}
+
+@media screen and (min-width: 1025px) {
+  .flex-container {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .flex-item {
+    font-size: 20px;
+    animation-name: pisca;
+    animation-duration: 4s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+}
